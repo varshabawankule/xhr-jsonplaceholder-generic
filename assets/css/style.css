@@ -1,0 +1,23 @@
+/* body{
+    background-color:#ededed;
+} */
+
+
+
+.spinner{
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top:0;
+    left:0;
+    color: rgb(114, 110, 103);
+    inset: 0;
+   
+}
+.card{
+    background-color: antiquewhite;
+    
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
